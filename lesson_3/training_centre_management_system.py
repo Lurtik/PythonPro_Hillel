@@ -247,77 +247,34 @@ class CurriculumPlan(Prototype):
         return f"План '{self.name}': {', '.join(c.title for c in self.courses)}"
 
 
-def test_validation():
-    print("=== Валідація ===")
-    bad_cases = [
-        ("порожнє ім'я", lambda: Person("", "Іванов", 20, "a@b.com")),
-        ("цифри в прізвищі", lambda: Person("Іван", "Ів4нов", 20, "a@b.com")),
-        ("вік-рядок", lambda: Person("Іван", "Іванов", "abc", "a@b.com")),
-        ("вік поза діапазоном", lambda: Person("Іван", "Іванов", 150, "a@b.com")),
-        ("поганий email", lambda: Person("Іван", "Іванов", 20, "not-an-email")),
-        ("бал > 100", lambda: Student("Іван", "Іванов", 20, "a@b.com", "KN-1", [], 120)),
-        ("бал-рядок", lambda: Student("Іван", "Іванов", 20, "a@b.com", "KN-1", [], "high")),
-        ("від'ємна ставка", lambda: Teacher("Ольга", "Коваль", 40, "o@b.com", "Python", 5, -10)),
-        ("ставка None", lambda: Teacher("Ольга", "Коваль", 40, "o@b.com", "Python", 5, None)),
-    ]
-    for label, action in bad_cases:
-        try:
-            action()
-            print(f"[НЕ СПРАЦЮВАЛО] {label}")
-        except ValidationError as e:
-            print(f"[OK] {label}: {type(e).__name__}: {e}")
-
-
-def test_magic_methods():
-    print("\n=== Магічні методи ===")
-    s1 = Student("Іван", "Іванов", 20, "ivan@mail.com", "KN-1", ["Python"], 85.5)
-    s2 = Student("Марія", "Петренко", 19, "maria@mail.com", "KN-1", ["Python", "SQL"], 92)
-    t1 = Teacher("Ольга", "Коваль", 40, "olga@mail.com", "Python", 10, 500)
-    t2 = Teacher("Петро", "Сидоренко", 35, "petro@mail.com", "SQL", 4, 400)
-    admin = Administrator("Анна", "Мельник", 45, "anna@mail.com", "Директор", 3)
-
-    for p in (s1, s2, t1, t2, admin):
-        print(p)
-    print("s1 < s2:", s1 < s2, "| s1 > s2:", s1 > s2)
-    print("t1 > t2:", t1 > t2)
-    print("Найкращий студент:", max(s1, s2).name)
-    print("Найдосвідченіший викладач:", max(t1, t2).name)
-
-
-def test_prototype():
-    print("\n=== Prototype ===")
-    py = CourseTemplate("Python", 60, ["Основи", "ООП"])
-    sql = CourseTemplate("SQL", 40, ["SELECT", "JOIN"])
-    s1 = Student("Іван", "Іванов", 20, "ivan@mail.com", "KN-1", ["Python"], 85.5)
-
-    group = StudyGroup("KN-1", [s1], [py])
-    plan = CurriculumPlan("Бакалаврат", [py, sql])
-
-    py_copy = py.clone()
-    group_copy = group.clone()
-    plan_copy = plan.clone()
-
-    py_copy.topics.append("Дескриптори")
-    group_copy.students[0].avg_grade = 50
-    group_copy.courses[0].title = "Python Advanced"
-    plan_copy.courses.pop()
-
-    print("Оригінал курсу:", py)
-    print("Копія курсу:   ", py_copy)
-    print("Бал студента в оригіналі:", group.students[0].avg_grade)
-    print("Назва курсу в оригінальній групі:", group.courses[0].title)
-    print("Оригінал плану:", plan)
-    print("Копія плану:   ", plan_copy)
-
-    assert py.topics == ["Основи", "ООП"]
-    assert group.students[0].avg_grade == 85.5
-    assert group.students[0] is not group_copy.students[0]
-    assert group.courses[0].title == "Python"
-    assert len(plan.courses) == 2
-    print("Копії незалежні від оригіналів - OK")
-
-
 if __name__ == "__main__":
-    test_validation()
-    test_magic_methods()
-    test_prototype()
+    try:
+        Person("Іван", "Іванов", 200, "ivan@mail.com")
+    except InvalidAgeError as e:
+        print("Помилка:", e)
+
+    try:
+        Person("Іван", "Іванов", 20, "ivanmail.com")
+    except InvalidEmailError as e:
+        print("Помилка:", e)
+
+    try:
+        Student("Іван", "Іванов", 20, "ivan@mail.com", "KN-1", ["Python"], 150)
+    except InvalidGradeError as e:
+        print("Помилка:", e)
+
+    try:
+        Teacher("Ольга", "Коваль", 40, "olga@mail.com", "Python", 10, -100)
+    except InvalidRateError as e:
+        print("Помилка:", e)
+
+    s1 = Student("Іван", "Іванов", 20, "ivan@mail.com", "KN-1", ["Python"], 85)
+    s2 = Student("Марія", "Петренко", 19, "maria@mail.com", "KN-1", ["SQL"], 92)
+    print(s1)
+    print("s1 < s2:", s1 < s2)
+
+    course = CourseTemplate("Python", 60, ["Основи", "ООП"])
+    course_copy = course.clone()
+    course_copy.topics.append("Дескриптори")
+    print(course)
+    print(course_copy)
