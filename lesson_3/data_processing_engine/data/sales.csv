@@ -1,0 +1,151 @@
+id,product,category,quantity,price,status
+1,Laptop,Electronics,1,1000.00,completed
+2,USB Cable,Accessories,1,5.00,cancelled
+3,Laptop,Electronics,1,1000.00,pending
+4,Laptop,Electronics,1,1000.00,cancelled
+5,Monitor,Electronics,3,250.00,cancelled
+6,USB Cable,Accessories,5,5.00,pending
+7,Mouse,Accessories,1,25.00,completed
+8,Office Chair,Furniture,5,110.00,pending
+9,Monitor,Electronics,2,250.00,pending
+10,Mouse,Accessories,5,25.00,cancelled
+11,Headphones,Electronics,3,90.00,cancelled
+12,USB Cable,Accessories,5,5.00,cancelled
+13,Office Chair,Furniture,1,110.00,completed
+14,USB Cable,Accessories,5,5.00,pending
+15,Monitor,Electronics,2,250.00,completed
+16,Headphones,Electronics,3,90.00,pending
+17,Smartphone,Electronics,2,800.00,pending
+18,Monitor,Electronics,1,250.00,completed
+19,Smartphone,Electronics,1,800.00,cancelled
+20,Headphones,Electronics,5,90.00,cancelled
+21,Monitor,Electronics,4,250.00,completed
+22,Headphones,Electronics,5,90.00,cancelled
+23,USB Cable,Accessories,5,5.00,cancelled
+24,Monitor,Electronics,3,250.00,cancelled
+25,Laptop,Electronics,4,1000.00,cancelled
+26,Desk,Furniture,2,180.00,pending
+27,Mouse,Accessories,4,25.00,completed
+28,Headphones,Electronics,4,90.00,pending
+29,Mouse,Accessories,3,25.00,pending
+30,Smartphone,Electronics,1,800.00,pending
+31,Laptop,Electronics,4,1000.00,cancelled
+32,USB Cable,Accessories,5,5.00,pending
+33,Headphones,Electronics,2,90.00,completed
+34,Office Chair,Furniture,5,110.00,cancelled
+35,Laptop,Electronics,4,1000.00,pending
+36,Headphones,Electronics,2,90.00,completed
+37,Smartphone,Electronics,4,800.00,cancelled
+38,Monitor,Electronics,1,250.00,completed
+39,Laptop,Electronics,2,1000.00,pending
+40,USB Cable,Accessories,-1,5.00,pending
+41,USB Cable,Accessories,4,5.00,pending
+42,Office Chair,Furniture,5,110.00,pending
+43,USB Cable,Accessories,5,5.00,completed
+44,Mouse,Accessories,4,25.00,cancelled
+45,Mouse,Accessories,2,25.00,pending
+46,Laptop,Electronics,1,1000.00,completed
+47,Mouse,Accessories,5,25.00,pending
+48,Office Chair,Furniture,3,110.00,completed
+49,Headphones,Electronics,3,90.00,completed
+50,Desk,Furniture,3,180.00,completed
+51,USB Cable,Accessories,4,5.00,cancelled
+52,Laptop,Electronics,1,1000.00,completed
+53,Office Chair,Furniture,1,110.00,completed
+54,Office Chair,Furniture,4,110.00,pending
+55,USB Cable,Accessories,4,5.00,unknown
+56,Headphones,Electronics,5,90.00,pending
+57,Laptop,Electronics,4,1000.00,pending
+58,Desk,Furniture,1,180.00,completed
+59,Headphones,Electronics,3,90.00,cancelled
+60,Headphones,Electronics,2,90.00,completed
+61,Smartphone,Electronics,3,800.00,completed
+62,Laptop,Electronics,5,1000.00,cancelled
+63,Office Chair,Furniture,3,110.00,pending
+64,Headphones,Electronics,4,90.00,cancelled
+65,Headphones,Electronics,3,90.00,pending
+66,Laptop,Electronics,3,1000.00,cancelled
+67,Headphones,Electronics,4,90.00,cancelled
+68,Smartphone,Electronics,1,800.00,cancelled
+69,Laptop,Electronics,5,1000.00,completed
+70,USB Cable,Accessories,4,5.00,pending
+71,Monitor,Electronics,4,250.00,pending
+72,Office Chair,Furniture,4,110.00,pending
+73,Laptop,Electronics,1,1000.00,pending
+74,USB Cable,Accessories,3,5.00,pending
+75,Laptop,Electronics,4,1000.00,cancelled
+76,USB Cable,Accessories,3,5.00,completed
+77,Office Chair,Furniture,1,110.00,cancelled
+78,Office Chair,Furniture,1,110.00,cancelled
+79,Smartphone,Electronics,2,800.00,completed
+80,Office Chair,Furniture,-1,110.00,completed
+81,Mouse,Accessories,2,25.00,completed
+82,Desk,Furniture,5,180.00,completed
+83,Desk,Furniture,4,180.00,cancelled
+84,Headphones,Electronics,4,90.00,pending
+85,Monitor,Electronics,4,250.00,cancelled
+86,Headphones,Electronics,3,90.00,pending
+87,Desk,Furniture,3,180.00,pending
+88,Monitor,Electronics,4,250.00,cancelled
+89,Desk,Furniture,5,180.00,pending
+90,Monitor,Electronics,4,250.00,cancelled
+91,Monitor,Electronics,5,250.00,pending
+92,Laptop,Electronics,3,1000.00,cancelled
+93,Office Chair,Furniture,4,110.00,pending
+94,Laptop,Electronics,2,1000.00,pending
+95,Office Chair,Furniture,5,110.00,completed
+96,Headphones,Electronics,2,90.00,cancelled
+97,Office Chair,Furniture,5,110.00,completed
+98,USB Cable,Accessories,3,5.00,cancelled
+99,Monitor,Electronics,2,250.00,pending
+100,Headphones,Electronics,5,90.00,pending
+101,Headphones,Electronics,1,90.00,completed
+102,Mouse,Accessories,5,25.00,cancelled
+103,Smartphone,Electronics,5,800.00,completed
+104,Monitor,Electronics,5,250.00,pending
+105,Monitor,Electronics,1,250.00,pending
+106,Desk,Furniture,3,180.00,pending
+107,Desk,Furniture,2,180.00,completed
+108,USB Cable,Accessories,4,5.00,cancelled
+109,Mouse,Accessories,3,25.00,cancelled
+110,Office Chair,Furniture,5,110.00,unknown
+111,Office Chair,Furniture,5,110.00,pending
+112,Monitor,Electronics,1,250.00,cancelled
+113,Mouse,Accessories,2,25.00,cancelled
+114,Headphones,Electronics,4,90.00,completed
+115,Mouse,Accessories,1,25.00,pending
+116,Headphones,Electronics,1,90.00,cancelled
+117,Monitor,Electronics,3,250.00,cancelled
+118,Laptop,Electronics,2,1000.00,cancelled
+119,Monitor,Electronics,2,250.00,completed
+120,Smartphone,Electronics,-1,800.00,pending
+121,Headphones,Electronics,1,90.00,completed
+122,Office Chair,Furniture,4,110.00,cancelled
+123,Headphones,Electronics,3,90.00,pending
+124,Headphones,Electronics,3,90.00,pending
+125,Office Chair,Furniture,5,110.00,completed
+126,Desk,Furniture,2,180.00,pending
+127,Mouse,Accessories,2,25.00,completed
+128,Monitor,Electronics,5,250.00,cancelled
+129,USB Cable,Accessories,2,5.00,cancelled
+130,Headphones,Electronics,1,90.00,cancelled
+131,USB Cable,Accessories,5,5.00,pending
+132,Headphones,Electronics,3,90.00,completed
+133,Office Chair,Furniture,4,110.00,cancelled
+134,Smartphone,Electronics,2,800.00,cancelled
+135,Laptop,Electronics,4,1000.00,pending
+136,Mouse,Accessories,3,25.00,cancelled
+137,Headphones,Electronics,4,90.00,cancelled
+138,Headphones,Electronics,1,90.00,pending
+139,USB Cable,Accessories,3,5.00,completed
+140,Office Chair,Furniture,4,110.00,completed
+141,Smartphone,Electronics,5,800.00,completed
+142,Mouse,Accessories,2,25.00,cancelled
+143,Headphones,Electronics,3,90.00,pending
+144,Desk,Furniture,4,180.00,pending
+145,Mouse,Accessories,2,25.00,completed
+146,Monitor,Electronics,2,250.00,pending
+147,USB Cable,Accessories,1,5.00,cancelled
+148,Mouse,Accessories,1,25.00,completed
+149,Monitor,Electronics,2,250.00,pending
+150,Mouse,Accessories,1,25.00,cancelled

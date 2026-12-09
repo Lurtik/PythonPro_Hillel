@@ -1,0 +1,15 @@
+========== SALES ANALYTICS ==========
+Total sales: 145
+Total revenue: 29095.00
+Average check: 709.63
+
+Most popular product: Office Chair
+Highest revenue category: Electronics
+
+Top 5 products:
+1. Smartphone - 12000.00
+2. Laptop - 8000.00
+3. Office Chair - 2640.00
+4. Monitor - 2500.00
+5. Desk - 1980.00
+=====================================
