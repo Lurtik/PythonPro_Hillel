@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Бронювання - ТурЛенд</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/">Головна</a>
+        <a href="/tours">Тури</a>
+        <a href="/booking">Бронювання</a>
+        <a href="/about">Про нас</a>
+    </nav>
+
+    <h1>Бронювання</h1>
+
+    {% if success %}
+    <div class="card">
+        <h2>Заявку прийнято!</h2>
+        <p>Дякуємо, {{ name }}!</p>
+        <p>Тур: {{ tour }}</p>
+        <p>Кількість людей: {{ people }}</p>
+        <p>Ваш email: {{ email }}</p>
+    </div>
+    <a class="button" href="/tours">Повернутися до турів</a>
+    {% else %}
+    <form method="post" action="/booking">
+        <label for="name">Ім'я</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="tour">Назва туру</label>
+        <select id="tour" name="tour" required>
+            {% for tour in tours %}
+            <option value="{{ tour.name }}">{{ tour.name }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="people">Кількість людей</label>
+        <input type="number" id="people" name="people" min="1" value="1" required>
+
+        <button type="submit">Надіслати заявку</button>
+    </form>
+    {% endif %}
+</body>
+</html>
